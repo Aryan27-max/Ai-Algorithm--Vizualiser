@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #04050b;
+  --surface: #0d111d;
+  --foreground: #e8ecff;
+  --muted: #9aa3c7;
+  --neon-blue: #42d6ff;
+  --neon-purple: #845dff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sora);
+  --font-heading: var(--font-orbitron);
+}
+
+body {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(66, 214, 255, 0.16), transparent 30%),
+    radial-gradient(circle at 80% 0%, rgba(132, 93, 255, 0.15), transparent 35%),
+    linear-gradient(135deg, #03040a 0%, #060811 40%, #020307 100%);
+  color: var(--foreground);
+  font-family: var(--font-sora), sans-serif;
+}
+
+.glass-panel {
+  background: linear-gradient(140deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 1px rgba(132, 93, 255, 0.15), 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+.glow-button {
+  box-shadow: 0 0 18px rgba(66, 214, 255, 0.35), inset 0 0 12px rgba(66, 214, 255, 0.2);
+}
+
+.grid-bg {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
